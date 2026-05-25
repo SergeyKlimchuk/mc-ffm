@@ -1,0 +1,17 @@
+{
+  "itemGroup.foodformood": "Example Mod Tab",
+  "block.foodformood.example_block": "Example Block",
+  "item.foodformood.example_item": "Example Item",
+
+  "foodformood.configuration.title": "Food For Mood Configs",
+  "foodformood.configuration.section.foodformood.common.toml": "Food For Mood Configs",
+  "foodformood.configuration.section.foodformood.common.toml.title": "Food For Mood Configs",
+  "foodformood.configuration.items": "Item List",
+  "foodformood.configuration.logDirtBlock": "Log Dirt Block",
+  "foodformood.configuration.magicNumberIntroduction": "Magic Number Text",
+  "foodformood.configuration.magicNumber": "Magic Number",
+
+  "item.foodformood.food.tomato": "Tomato",
+  "item.foodformood.seeds.tomato": "Tomato Seeds",
+  "block.foodformood.crops.tomato": "Tomato Crops"
+}
